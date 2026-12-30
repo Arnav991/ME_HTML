@@ -1,0 +1,51 @@
+1 body {
+2 font-family: Arial , sans-serif;
+3 margin: 20px;
+4 }
+5
+6 header {
+7 padding: 15px;
+8 text-align: center;
+9 background-color: #ddd;
+10 }
+11
+12 h3 {
+13 margin: 0;
+14 font-size: 18px;
+15 }
+16
+17 .menu {
+18 margin-top: 15px;
+19 }
+20
+21 .menu a {
+22 display: inline-block;
+23 background-color: lightblue;
+24 color: black;
+25 padding: 8px;
+26 margin: 3px;
+27 text-decoration: none;
+28 }
+29
+30 .menu a:hover {
+31 background-color: skyblue;
+32 }
+33
+34 .dashboard {
+35 margin-top: 10px;
+36 overflow: auto;
+37 }
+38
+39 .dashboard a {
+40 float: left;
+41 background-color: lightgreen;
+42 color: black;
+43 padding: 8px;
+44 margin: 3px;
+45 text-decoration: none;
+46 }
+47
+48 .clear {
+49 clear: both;
+50 }
+5
