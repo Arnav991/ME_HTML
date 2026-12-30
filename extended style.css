@@ -1,0 +1,88 @@
+1 * {
+2 margin: 0;
+3 padding: 0;
+4 box-sizing: border-box;
+5 }
+6
+7 body {
+8 font-family: Arial , sans-serif;
+9 }
+10
+11 /* Mobile first */
+12 .navbar {
+13 display: flex;
+14 flex-wrap: wrap;
+15 justify-content: space-between;
+16 align-items: center;
+17 background-color: #222;
+18 padding: 1rem;
+19 }
+20
+21 .logo {
+22 color: white;
+23 font-size: 1.4rem;
+24 font-weight: bold;
+25 }
+26
+27 #menu-toggle {
+28 display: none;
+29 }
+30
+31 .hamburger {
+32 color: white;
+33 font-size: 1.8rem;
+34 cursor: pointer;
+35 }
+36
+37 .right-menu {
+38 display: flex;
+39 gap: 1rem;
+40 }
+41
+42 .navbar a {
+43 color: white;
+44 text-decoration: none;
+45 }
+46
+47 .nav-links {
+48 display: none;
+49 width: 100%;
+50 flex-direction: column;
+51 align-items: center;
+52 gap: 1rem;
+53 padding-top: 1rem;
+54 }
+55
+56 #menu-toggle:checked ~ .nav-links {
+57 display: flex;
+58 }
+59
+60 .nav-links a:hover {
+61 color: orange;
+62 }
+63
+64 .content {
+65 padding: 1rem;
+66 }
+67
+68 /* Tablet and desktop */
+69 @media (min-width: 48rem) {
+70 .hamburger {
+71 display: none;
+72 }
+73
+74 .nav-links {
+75 display: flex;
+76 width: auto;
+77 flex-direction: row;
+78 gap: 1.5rem;
+79 padding-top: 0;
+80 order: 1;
+81 }
+82
+83 .right-menu {
+84 order: 2;
+85 }
+86
+87 }
+88
