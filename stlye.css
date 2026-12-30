@@ -1,0 +1,55 @@
+body {
+2 font-family: Arial , sans-serif;
+3 background-color: #f4f7fb;
+4 margin: 0;
+5 padding: 20px;
+6 }
+7
+8 header {
+9 background-color: #222;
+10 color: white;
+11 text-align: center;
+12 padding: 10px;
+13 font-size: 22px;
+14 }
+15
+16 .product {
+17 width: 300px;
+18 margin: 20px auto;
+19 background-color: white;
+20 padding: 10px;
+21 border: 1px solid #ddd;
+22 border-radius: 5px;
+23 }
+24
+25 .product img {
+26 width: 100%;
+27 height: 180px;
+28 object-fit: contain;
+29 background-color: #f5f5f5;
+30 }
+31
+32 h3 {
+33 font-size: 16px;
+34 margin-bottom: 5px;
+35 }
+36
+37 p {
+38 font-size: 12px;
+39 color: gray;
+40 }
+41
+42 .price {
+43 color: green;
+44 font-weight: bold;
+45 }
+46
+47 button {
+48 width: 100%;
+49 padding: 10px;
+50 background-color: #0875d1;
+51 color: white;
+52 border: none;
+53 cursor: pointer;
+54 }
+55
